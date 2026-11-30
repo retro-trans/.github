@@ -76,7 +76,7 @@ Prefer doing it by hand? xdelta releases also work with [Delta Patcher](https://
 
 | Game | System | Serial | Latest |
 |---|---|---|---|
-| [Bounty Sword First](https://github.com/retro-trans/Bounty-Sword-First) | PS1 | SLPS-00757 | <!--v:Bounty-Sword-First-->[`v0.5.20`](https://github.com/retro-trans/Bounty-Sword-First/releases/latest)<!--/v--> |
+| [Bounty Sword First](https://github.com/retro-trans/Bounty-Sword-First) | PS1 | SLPS-00757 | <!--v:Bounty-Sword-First-->[`v0.5.24`](https://github.com/retro-trans/Bounty-Sword-First/releases/latest)<!--/v--> |
 | [Bounty Sword: Double Edge](https://github.com/retro-trans/Bounty-Sword-Double-Edge) | PS1 | SLPS-01479 | <!--v:Bounty-Sword-Double-Edge-->[`v0.3.19`](https://github.com/retro-trans/Bounty-Sword-Double-Edge/releases/latest)<!--/v--> |
 
 ### More games
