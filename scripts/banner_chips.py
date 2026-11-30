@@ -5,7 +5,7 @@ Edit SYSTEMS and run: python scripts/banner_chips.py
 import re
 from pathlib import Path
 
-SYSTEMS = ["PS1", "PS2", "PS3", "PSP", "VITA", "DREAMCAST", "GAMECUBE", "PC"]
+SYSTEMS = ["PS1", "PS2", "PS3", "PSP", "VITA", "DREAMCAST", "GAMECUBE", "DS", "PC"]
 
 BANNER = Path(__file__).resolve().parent.parent / "profile" / "banner.svg"
 WIDTH, Y, GAP, BG = 1280, 286, 14, "#0e0b1c"
