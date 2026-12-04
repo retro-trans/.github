@@ -19,6 +19,8 @@ Every project ships as a small **patch you apply to your own disc dump** (xdelta
 
 Prefer doing it by hand? xdelta releases also work with [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or `xdelta3`, and DCP releases with the app's **DCP** tab. The project's README lists the hashes. Vita releases also support Vita3K and hardware rePatch through the app.
 
+On a **Steam Deck**? [Deck Retro Updater](https://github.com/retro-trans/deck-retro-updater) finds the games in your EmuDeck folders and Steam library and updates them to the latest verified release.
+
 ## ▸ Game select
 
 ### Super Robot Wars
@@ -78,6 +80,13 @@ Prefer doing it by hand? xdelta releases also work with [Delta Patcher](https://
 |---|---|---|---|
 | [Bounty Sword First](https://github.com/retro-trans/Bounty-Sword-First) | PS1 | SLPS-00757 | <!--v:Bounty-Sword-First-->[`v0.5.24`](https://github.com/retro-trans/Bounty-Sword-First/releases/latest)<!--/v--> |
 | [Bounty Sword: Double Edge](https://github.com/retro-trans/Bounty-Sword-Double-Edge) | PS1 | SLPS-01479 | <!--v:Bounty-Sword-Double-Edge-->[`v0.3.19`](https://github.com/retro-trans/Bounty-Sword-Double-Edge/releases/latest)<!--/v--> |
+
+### Brave Saga
+
+| Game | System | Serial | Latest |
+|---|---|---|---|
+| [Brave Saga](https://github.com/retro-trans/Brave-Saga) | PS1 | SLPS-01756 | <!--v:Brave-Saga-->[`v0.8.1`](https://github.com/retro-trans/Brave-Saga/releases/latest)<!--/v--> |
+| [Brave Saga 2](https://github.com/retro-trans/Brave-Saga-2) | PS1 | SLPS-02580 · SLPS-02581 | <!--v:Brave-Saga-2-->[`v0.8.0`](https://github.com/retro-trans/Brave-Saga-2/releases/latest)<!--/v--> |
 
 ### More games
 
