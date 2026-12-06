@@ -99,7 +99,7 @@ On a **Steam Deck**? [Deck Retro Updater](https://github.com/retro-trans/deck-re
 | [Eberouge](https://github.com/retro-trans/Eberouge) | PS1 | SLPS-00844 · SLPS-00845 | <!--v:Eberouge-->[`v0.8.0`](https://github.com/retro-trans/Eberouge/releases/latest)<!--/v--> |
 | [Fushigi no Dungeon: Fuurai no Shiren DS2 – Sabaku no Majou](https://github.com/retro-trans/Shiren-DS2) | Nintendo DS | NTR-YWFJ-JPN | <!--v:Shiren-DS2-->[`v0.8.0`](https://github.com/retro-trans/Shiren-DS2/releases/latest)<!--/v--> |
 | [Getter Robo Daikessen!](https://github.com/retro-trans/Getter-Robo-Daikessen) | PS1 | SLPS-02232 | <!--v:Getter-Robo-Daikessen-->[`v0.8.33`](https://github.com/retro-trans/Getter-Robo-Daikessen/releases/latest)<!--/v--> |
-| [Heroes Phantasia](https://github.com/retro-trans/Heroes-Phantasia) | PSP | ULJS-00456 | <!--v:Heroes-Phantasia-->[`v0.1.64`](https://github.com/retro-trans/Heroes-Phantasia/releases/latest)<!--/v--> |
+| [Heroes Phantasia](https://github.com/retro-trans/Heroes-Phantasia) | PSP | ULJS-00456 | <!--v:Heroes-Phantasia-->[`v0.1.69`](https://github.com/retro-trans/Heroes-Phantasia/releases/latest)<!--/v--> |
 | [Kengo 3](https://github.com/retro-trans/Kengo-3) | PS2 | SLPM-65700 | <!--v:Kengo-3-->[`v0.8.0`](https://github.com/retro-trans/Kengo-3/releases/latest)<!--/v--> |
 | [Lost Heroes](https://github.com/retro-trans/Lost-Heroes) | PSP | NPJH50647 | <!--v:Lost-Heroes-->[`v0.1.20`](https://github.com/retro-trans/Lost-Heroes/releases/latest)<!--/v--> |
 | [Marionette Handler 2](https://github.com/retro-trans/Marionnete-Handler-2) | Dreamcast | — | <!--v:Marionnete-Handler-2-->[`v0.1.17`](https://github.com/retro-trans/Marionnete-Handler-2/releases/latest)<!--/v--> |
