@@ -27,9 +27,9 @@ On a **Steam Deck**? [Deck Retro Updater](https://github.com/retro-trans/deck-re
 
 | Game | System | Serial | Latest |
 |---|---|---|---|
-| [Super Robot Wars Z](https://github.com/retro-trans/SRW-Z) | PS2 | SLPS-25887 · SLPS-73270 | <!--v:SRW-Z-->[`v0.9.93`](https://github.com/retro-trans/SRW-Z/releases/latest)<!--/v--> |
+| [Super Robot Wars Z](https://github.com/retro-trans/SRW-Z) | PS2 | SLPS-25887 · SLPS-73270 | <!--v:SRW-Z-->[`v0.9.94`](https://github.com/retro-trans/SRW-Z/releases/latest)<!--/v--> |
 | [Super Robot Wars Z Special Disc](https://github.com/retro-trans/SRW-Z-Special-Disc) | PS2 | SLPS-25920 | <!--v:SRW-Z-Special-Disc-->[`v0.3.20`](https://github.com/retro-trans/SRW-Z-Special-Disc/releases/latest)<!--/v--> |
-| [Super Robot Wars Z3: Jigoku-hen](https://github.com/retro-trans/SRW-Z3) | PS3 · Vita | BLJS10256 · PCSG00264 | <!--v:SRW-Z3-->[`v0.9.9`](https://github.com/retro-trans/SRW-Z3/releases/latest)<!--/v--> |
+| [Super Robot Wars Z3: Jigoku-hen](https://github.com/retro-trans/SRW-Z3) | PS3 · Vita | BLJS10256 · PCSG00264 | <!--v:SRW-Z3-->[`v0.9.10`](https://github.com/retro-trans/SRW-Z3/releases/latest)<!--/v--> |
 | [Super Robot Wars Z3: Rengoku-hen](https://github.com/retro-trans/SRW-Z3-R) | PS3 | NPJB00689 | <!--v:SRW-Z3-R-->[`v0.9.4`](https://github.com/retro-trans/SRW-Z3-R/releases/latest)<!--/v--> |
 | [Super Robot Wars Z3: Tengoku-hen](https://github.com/retro-trans/SRW-Z3-2) | PS3 | BLJS10299 | <!--v:SRW-Z3-2-->[`v0.5.60`](https://github.com/retro-trans/SRW-Z3-2/releases/latest)<!--/v--> |
 | [Super Robot Wars MX / MX Portable](https://github.com/retro-trans/SRW-MX-Portable) | PS2 · PSP | SLPS-25345 · ULJS-00041 | <!--v:SRW-MX-Portable-->[`v0.9.7`](https://github.com/retro-trans/SRW-MX-Portable/releases/latest)<!--/v--> |
@@ -99,8 +99,8 @@ On a **Steam Deck**? [Deck Retro Updater](https://github.com/retro-trans/deck-re
 | [Eberouge](https://github.com/retro-trans/Eberouge) | PS1 | SLPS-00844 · SLPS-00845 | <!--v:Eberouge-->[`v0.8.0`](https://github.com/retro-trans/Eberouge/releases/latest)<!--/v--> |
 | [Fushigi no Dungeon: Fuurai no Shiren DS2 – Sabaku no Majou](https://github.com/retro-trans/Shiren-DS2) | Nintendo DS | NTR-YWFJ-JPN | <!--v:Shiren-DS2-->[`v0.8.0`](https://github.com/retro-trans/Shiren-DS2/releases/latest)<!--/v--> |
 | [Getter Robo Daikessen!](https://github.com/retro-trans/Getter-Robo-Daikessen) | PS1 | SLPS-02232 | <!--v:Getter-Robo-Daikessen-->[`v0.8.33`](https://github.com/retro-trans/Getter-Robo-Daikessen/releases/latest)<!--/v--> |
-| [Heroes Phantasia](https://github.com/retro-trans/Heroes-Phantasia) | PSP | ULJS-00456 | <!--v:Heroes-Phantasia-->[`v0.1.69`](https://github.com/retro-trans/Heroes-Phantasia/releases/latest)<!--/v--> |
-| [Kengo 3](https://github.com/retro-trans/Kengo-3) | PS2 | SLPM-65700 | <!--v:Kengo-3-->[`v0.8.0`](https://github.com/retro-trans/Kengo-3/releases/latest)<!--/v--> |
+| [Heroes Phantasia](https://github.com/retro-trans/Heroes-Phantasia) | PSP | ULJS-00456 | <!--v:Heroes-Phantasia-->[`v0.1.71`](https://github.com/retro-trans/Heroes-Phantasia/releases/latest)<!--/v--> |
+| [Kengo 3](https://github.com/retro-trans/Kengo-3) | PS2 | SLPM-65700 | <!--v:Kengo-3-->[`v0.8.1`](https://github.com/retro-trans/Kengo-3/releases/latest)<!--/v--> |
 | [Lost Heroes](https://github.com/retro-trans/Lost-Heroes) | PSP | NPJH50647 | <!--v:Lost-Heroes-->[`v0.1.20`](https://github.com/retro-trans/Lost-Heroes/releases/latest)<!--/v--> |
 | [Marionette Handler 2](https://github.com/retro-trans/Marionnete-Handler-2) | Dreamcast | — | <!--v:Marionnete-Handler-2-->[`v0.1.17`](https://github.com/retro-trans/Marionnete-Handler-2/releases/latest)<!--/v--> |
 | [Mobile Suit Gundam: Climax U.C.](https://github.com/retro-trans/Gundam-Climax-UC) | PS2 | SLPS-25627 | <!--v:Gundam-Climax-UC-->[`v0.8.1`](https://github.com/retro-trans/Gundam-Climax-UC/releases/latest)<!--/v--> |
@@ -109,7 +109,7 @@ On a **Steam Deck**? [Deck Retro Updater](https://github.com/retro-trans/deck-re
 | [Seireiki Rayblade](https://github.com/retro-trans/Seireiki-Rayblade) | Dreamcast | T-42201M | <!--v:Seireiki-Rayblade-->[`v0.7.51`](https://github.com/retro-trans/Seireiki-Rayblade/releases/latest)<!--/v--> |
 | [Summon Night 3](https://github.com/retro-trans/Summon-Night-3) | PSP | NPJH50380 | <!--v:Summon-Night-3-->[`v0.1.88`](https://github.com/retro-trans/Summon-Night-3/releases/latest)<!--/v--> |
 | [Super Tokusatsu Taisen 2001](https://github.com/retro-trans/Super-Tokusatsu-Taisen-2001) | PS1 | SLPS-02863 | <!--v:Super-Tokusatsu-Taisen-2001-->[`v0.9.12`](https://github.com/retro-trans/Super-Tokusatsu-Taisen-2001/releases/latest)<!--/v--> |
-| [Tengai Makyou II: Manji Maru](https://github.com/retro-trans/Tengai-Makyou-II) | GameCube | GT2J | <!--v:Tengai-Makyou-II-->[`v0.8.7`](https://github.com/retro-trans/Tengai-Makyou-II/releases/latest)<!--/v--> |
+| [Tengai Makyou II: Manji Maru](https://github.com/retro-trans/Tengai-Makyou-II) | GameCube | GT2J | <!--v:Tengai-Makyou-II-->[`v0.8.8`](https://github.com/retro-trans/Tengai-Makyou-II/releases/latest)<!--/v--> |
 | [Vampir: Kyuuketsuki Densetsu](https://github.com/retro-trans/Vampir) | PS1 | SLPS-01932 | <!--v:Vampir-->[`v0.6.1`](https://github.com/retro-trans/Vampir/releases/latest)<!--/v--> |
 | [Wizardry Perfect Pack: Prisoners of the Lost City](https://github.com/retro-trans/Wizardry-Perfect-Pack) | PS3 | NPJB00162 | <!--v:Wizardry-Perfect-Pack-->[`v0.1.27`](https://github.com/retro-trans/Wizardry-Perfect-Pack/releases/latest)<!--/v--> |
 
