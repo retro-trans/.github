@@ -112,7 +112,7 @@ On a **Steam Deck**? [Deck Retro Updater](https://github.com/retro-trans/deck-re
 | Game | System | Serial | Latest |
 |---|---|---|---|
 | [Angelique Special 2](https://github.com/retro-trans/Angelique-Special-2) | PS1 | SLPS-00805 | <!--v:Angelique-Special-2-->[`v0.8.0`](https://github.com/retro-trans/Angelique-Special-2/releases/latest)<!--/v--> |
-| [Angelique Duet](https://github.com/retro-trans/Angelique-Duet) | PS1 | SLPS-01337 | <!--v:Angelique-Duet-->[`v0.8.0`](https://github.com/retro-trans/Angelique-Duet/releases/latest)<!--/v--> |
+| [Angelique Duet](https://github.com/retro-trans/Angelique-Duet) | PS1 | SLPS-01337 | <!--v:Angelique-Duet-->[`v0.8.1`](https://github.com/retro-trans/Angelique-Duet/releases/latest)<!--/v--> |
 
 ### More games
 
