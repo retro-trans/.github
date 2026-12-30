@@ -112,7 +112,7 @@ On a **Steam Deck**? [Deck Retro Updater](https://github.com/retro-trans/deck-re
 | Game | System | Serial | Latest |
 |---|---|---|---|
 | [Angelique Special 2](https://github.com/retro-trans/Angelique-Special-2) | PS1 | SLPS-00805 | <!--v:Angelique-Special-2-->[`v0.8.0`](https://github.com/retro-trans/Angelique-Special-2/releases/latest)<!--/v--> |
-| [Angelique Duet](https://github.com/retro-trans/Angelique-Duet) | PS1 | SLPS-01337 | <!--v:Angelique-Duet-->[`v0.8.1`](https://github.com/retro-trans/Angelique-Duet/releases/latest)<!--/v--> |
+| [Angelique Duet](https://github.com/retro-trans/Angelique-Duet) | PS1 | SLPS-01337 | <!--v:Angelique-Duet-->[`v0.8.2`](https://github.com/retro-trans/Angelique-Duet/releases/latest)<!--/v--> |
 
 ### More games
 
@@ -132,7 +132,7 @@ On a **Steam Deck**? [Deck Retro Updater](https://github.com/retro-trans/deck-re
 | [Custom Robo V2](https://github.com/retro-trans/Custom-Robo-V2) | Nintendo 64 | NCZJ | <!--v:Custom-Robo-V2-->[`v0.8.0`](https://github.com/retro-trans/Custom-Robo-V2/releases/latest)<!--/v--> |
 | [Dragon Quest & Final Fantasy in Itadaki Street Portable](https://github.com/retro-trans/Itadaki-Street-Portable) | PSP | ULJM-05127 | <!--v:Itadaki-Street-Portable-->[`v0.8.0`](https://github.com/retro-trans/Itadaki-Street-Portable/releases/latest)<!--/v--> |
 | [Eberouge](https://github.com/retro-trans/Eberouge) | PS1 | SLPS-00844 · SLPS-00845 | <!--v:Eberouge-->[`v0.8.0`](https://github.com/retro-trans/Eberouge/releases/latest)<!--/v--> |
-| [es](https://github.com/retro-trans/es) | Dreamcast | T-45501M | <!--v:es-->[`v0.5.4`](https://github.com/retro-trans/es/releases/latest)<!--/v--> |
+| [es](https://github.com/retro-trans/es) | Dreamcast | T-45501M | <!--v:es-->[`v0.5.5`](https://github.com/retro-trans/es/releases/latest)<!--/v--> |
 | [Etrian Mystery Dungeon 2](https://github.com/retro-trans/Etrian-Mystery-Dungeon-2) | Nintendo 3DS | CTR-P-BD5J | <!--v:Etrian-Mystery-Dungeon-2-->[`v0.8.0`](https://github.com/retro-trans/Etrian-Mystery-Dungeon-2/releases/latest)<!--/v--> |
 | [Fushigi no Dungeon: Fuurai no Shiren DS2 – Sabaku no Majou](https://github.com/retro-trans/Shiren-DS2) | Nintendo DS | NTR-YWFJ-JPN | <!--v:Shiren-DS2-->[`v0.8.0`](https://github.com/retro-trans/Shiren-DS2/releases/latest)<!--/v--> |
 | [Genesis of Aquarion](https://github.com/retro-trans/Genesis-of-Aquarion) | PS2 | SLPS-25519 | <!--v:Genesis-of-Aquarion-->[`v0.8.0`](https://github.com/retro-trans/Genesis-of-Aquarion/releases/latest)<!--/v--> |
